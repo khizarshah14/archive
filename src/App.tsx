@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Github, Twitter, Linkedin } from 'lucide-react';
+import { X, Twitter, Linkedin } from 'lucide-react';
 import appsData from './data/apps.json';
 import foundersData from './data/founders.json';
 import type { AppConfig, Founder } from './types';
@@ -214,7 +214,7 @@ function App() {
           </div>
 
           <div className="flex gap-6">
-            <a href="#" className="text-text-muted hover:text-accent transition-colors"><Github className="w-5 h-5" /></a>
+
             <a href="#" className="text-text-muted hover:text-accent transition-colors"><Twitter className="w-5 h-5" /></a>
             <a href="#" className="text-text-muted hover:text-accent transition-colors"><Linkedin className="w-5 h-5" /></a>
           </div>
